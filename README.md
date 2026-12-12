@@ -6,7 +6,7 @@ This repository is where we post what changed in each release. The apps themselv
 
 - Website: https://interviewman.com
 - Download for any platform: https://interviewman.com/download
-- Homebrew (macOS): `brew install --cask interviewman` (submitted, waiting for review)
+- Homebrew (macOS): `brew install --cask interviewman` ([formulae.brew.sh](https://formulae.brew.sh/cask/interviewman))
 
 To get notified about new versions, click **Watch → Custom → Releases** at the top of this page.
 
